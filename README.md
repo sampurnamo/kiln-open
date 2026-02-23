@@ -159,7 +159,7 @@ Run Claude Code with `--dangerously-skip-permissions`. I spawn agents, write fil
 
 ## 🌊 Upstream Layering
 
-Keep your fork wired to upstream so you can rebase Codex-native overlays cleanly:
+Keep your fork wired to upstream so you can rebase open-runtime overlays cleanly:
 
 ```bash
 git remote add upstream https://github.com/Fredasterehub/kiln.git
@@ -169,10 +169,13 @@ git rebase upstream/v2
 ```
 
 This keeps active upstream development intact while your runtime/provider overlay lives in your fork branch.
-Fork strategy details live in `docs/CODEX-FORK-STRATEGY.md`.
-Runtime operations/testing guide: `docs/CODEX-RUNTIME-OPERATIONS.md`.
-Session handoff: `docs/handoff-2026-02-23-codex-softfork.md`.
-Naming: this forked runtime overlay is referred to as **Kiln-Codex** (distinct from native upstream **Kiln**).
+Fork strategy details live in `docs/OPEN-FORK-STRATEGY.md`.
+Runtime operations/testing guide: `docs/OPEN-RUNTIME-OPERATIONS.md`.
+Session handoff: `docs/handoff-2026-02-23-open-softfork.md`.
+Fork delta tracking (required for non-trivial overlay/core changes): `docs/FORK-DELTA-MANIFEST.md`.
+Naming: this forked runtime overlay is referred to as **Kiln-Open** (distinct from native upstream **Kiln**).
+
+Contributor rule: classify each meaningful change as Class A/B/C (see `docs/OPEN-FORK-STRATEGY.md`) and record Class B/C deltas in the manifest before merge.
 
 <br>
 
@@ -500,3 +503,4 @@ More agents. A fraction of the surface area. The models matured. The framework s
   The universe has an extraordinary sense of humor."</em><br>
   <sub>&mdash; Kiln</sub>
 </p>
+
